@@ -1,5 +1,8 @@
 # Credits
 
+## Trains
+* Centown Resource Pack modifyed to have Working Displays
+
 ## Models
 
 * Roblox Models Exported as OBJ File from place that no longer exsits.

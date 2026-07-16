@@ -1,6 +1,485 @@
 {
     "vehicles":
-    [],
+    [
+        {
+      "id": "b1111a_cm1_train_mini_cab_2",
+      "name": "Railway Vision B1 K-Train Cab (Backwards, Mini)",
+      "color": "ac7aff",
+      "transportMode": "TRAIN",
+      "width": 2,
+      "couplingPadding1": 0,
+      "couplingPadding2": 2,
+      "wikipediaArticle": "MTR_Rotem_EMU",
+      "tags": [
+        "family:k_train",
+        "iso_3166:HK",
+        "doors:2",
+        "type:cab_2"
+      ],
+      "models": [
+        {
+          "modelResource": "mtr:models/vehicle/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_common.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_end_1.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_head_2.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/door_overlay.bbmodel",
+          "textureResource": "mtr:textures/overlay/door_overlay_k_train_left.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_door_left_overlay.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:train/krv/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "modelPropertiesResource": "mtr:train/krv/k_train_display_prop.json",
+          "positionDefinitionsResource": "mtr:train/krv/k_train_display_def_mini.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/door_overlay.bbmodel",
+          "textureResource": "mtr:textures/overlay/door_overlay_k_train_right.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_door_right_overlay.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        }
+      ],
+      "bogie1Models": [
+        {
+          "modelResource": "mtr:models/vehicle/bogie_1.bbmodel",
+          "textureResource": "mtr:textures/vehicle/bogie_1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/bogie_1.json",
+          "positionDefinitionsResource": "mtr:properties/definition/origin.json"
+        }
+      ],
+      "bogie2Models": [
+        {
+          "modelResource": "mtr:models/vehicle/bogie_1.bbmodel",
+          "textureResource": "mtr:textures/vehicle/bogie_1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/bogie_1.json",
+          "positionDefinitionsResource": "mtr:properties/definition/origin.json"
+        }
+      ],
+      "hasGangway1": true,
+      "hasGangway2": false,
+      "legacySpeedSoundBaseResource": "k_train",
+      "legacySpeedSoundCount": 66,
+      "legacyDoorSoundBaseResource": "k_train",
+      "legacyDoorCloseSoundTime": 1,
+      "length": 10,
+      "bogie1Position": -5,
+      "bogie2Position": 1
+    },
+    {
+      "id": "b1111a_cm1_train_mini_trailer",
+      "name": "Railway Vision B1 K-Train Trailer (Mini)",
+      "color": "ac7aff",
+      "transportMode": "TRAIN",
+      "width": 2,
+      "couplingPadding1": 0,
+      "couplingPadding2": 0,
+      "wikipediaArticle": "MTR_Rotem_EMU",
+      "tags": [
+        "family:rv_k_train",
+        "iso_3166:HK",
+        "doors:2",
+        "type:trailer"
+      ],
+      "models": [
+        {
+          "modelResource": "mtr:models/vehicle/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_common.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_end_1.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:train/krv/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "modelPropertiesResource": "mtr:train/krv/k_train_display_prop.json",
+          "positionDefinitionsResource": "mtr:train/krv/k_train_display_def_mini.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_end_2.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/door_overlay.bbmodel",
+          "textureResource": "mtr:textures/overlay/door_overlay_k_train_left.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_door_left_overlay.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/door_overlay.bbmodel",
+          "textureResource": "mtr:textures/overlay/door_overlay_k_train_right.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_door_right_overlay.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        }
+      ],
+      "bogie1Models": [
+        {
+          "modelResource": "mtr:models/vehicle/bogie_1.bbmodel",
+          "textureResource": "mtr:textures/vehicle/bogie_1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/bogie_1.json",
+          "positionDefinitionsResource": "mtr:properties/definition/origin.json"
+        }
+      ],
+      "bogie2Models": [
+        {
+          "modelResource": "mtr:models/vehicle/bogie_1.bbmodel",
+          "textureResource": "mtr:textures/vehicle/bogie_1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/bogie_1.json",
+          "positionDefinitionsResource": "mtr:properties/definition/origin.json"
+        }
+      ],
+      "hasGangway1": true,
+      "hasGangway2": true,
+      "legacySpeedSoundBaseResource": "k_train",
+      "legacySpeedSoundCount": 66,
+      "legacyDoorSoundBaseResource": "k_train",
+      "legacyDoorCloseSoundTime": 1,
+      "length": 10,
+      "bogie1Position": -5,
+      "bogie2Position": 5
+    },
+    {
+      "id": "b1111a_cm1_train_mini_cab_1",
+      "name": "Railway Vision B1 K-Train Cab (Forwards, Mini)",
+      "color": "ac7aff",
+      "transportMode": "TRAIN",
+      "width": 2,
+      "couplingPadding1": 2,
+      "couplingPadding2": 0,
+      "wikipediaArticle": "MTR_Rotem_EMU",
+      "tags": [
+        "family:rv_k_train",
+        "iso_3166:HK",
+        "doors:2",
+        "type:cab_1"
+      ],
+      "models": [
+        {
+          "modelResource": "mtr:models/vehicle/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_common.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_head_1.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:train/krv/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "modelPropertiesResource": "mtr:train/krv/k_train_display_prop.json",
+          "positionDefinitionsResource": "mtr:train/krv/k_train_display_def_mini.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_end_2.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/door_overlay.bbmodel",
+          "textureResource": "mtr:textures/overlay/door_overlay_k_train_left.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_door_left_overlay.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/door_overlay.bbmodel",
+          "textureResource": "mtr:textures/overlay/door_overlay_k_train_right.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_door_right_overlay.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        }
+      ],
+      "bogie1Models": [
+        {
+          "modelResource": "mtr:models/vehicle/bogie_1.bbmodel",
+          "textureResource": "mtr:textures/vehicle/bogie_1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/bogie_1.json",
+          "positionDefinitionsResource": "mtr:properties/definition/origin.json"
+        }
+      ],
+      "bogie2Models": [
+        {
+          "modelResource": "mtr:models/vehicle/bogie_1.bbmodel",
+          "textureResource": "mtr:textures/vehicle/bogie_1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/bogie_1.json",
+          "positionDefinitionsResource": "mtr:properties/definition/origin.json"
+        }
+      ],
+      "hasGangway1": false,
+      "hasGangway2": true,
+      "legacySpeedSoundBaseResource": "k_train",
+      "legacySpeedSoundCount": 66,
+      "legacyDoorSoundBaseResource": "k_train",
+      "legacyDoorCloseSoundTime": 1,
+      "length": 10,
+      "bogie1Position": -1,
+      "bogie2Position": 5
+    },
+
+
+
+    {
+      "id": "m1_banqiao_mini_cab_2",
+      "name": "Railway Vision M1 K-Train Cab (Backwards, Mini)",
+      "color": "ac7aff",
+      "transportMode": "TRAIN",
+      "width": 2,
+      "couplingPadding1": 0,
+      "couplingPadding2": 2,
+      "wikipediaArticle": "MTR_Rotem_EMU",
+      "tags": [
+        "family:k_train",
+        "iso_3166:HK",
+        "doors:2",
+        "type:cab_2"
+      ],
+      "models": [
+        {
+          "modelResource": "mtr:models/vehicle/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_common.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_end_1.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_head_2.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/door_overlay.bbmodel",
+          "textureResource": "mtr:textures/overlay/door_overlay_k_train_left.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_door_left_overlay.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:train/krv/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "modelPropertiesResource": "mtr:train/krv/k_train_display_prop.json",
+          "positionDefinitionsResource": "mtr:train/krv/k_train_display_def_mini.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/door_overlay.bbmodel",
+          "textureResource": "mtr:textures/overlay/door_overlay_k_train_right.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_door_right_overlay.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        }
+      ],
+      "bogie1Models": [
+        {
+          "modelResource": "mtr:models/vehicle/bogie_1.bbmodel",
+          "textureResource": "mtr:textures/vehicle/bogie_1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/bogie_1.json",
+          "positionDefinitionsResource": "mtr:properties/definition/origin.json"
+        }
+      ],
+      "bogie2Models": [
+        {
+          "modelResource": "mtr:models/vehicle/bogie_1.bbmodel",
+          "textureResource": "mtr:textures/vehicle/bogie_1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/bogie_1.json",
+          "positionDefinitionsResource": "mtr:properties/definition/origin.json"
+        }
+      ],
+      "hasGangway1": true,
+      "hasGangway2": false,
+      "legacySpeedSoundBaseResource": "k_train",
+      "legacySpeedSoundCount": 66,
+      "legacyDoorSoundBaseResource": "k_train",
+      "legacyDoorCloseSoundTime": 1,
+      "length": 10,
+      "bogie1Position": -5,
+      "bogie2Position": 1
+    },
+    {
+      "id": "m1_banqiao_mini_trailer",
+      "name": "Railway Vision M1 K-Train Trailer (Mini)",
+      "color": "ac7aff",
+      "transportMode": "TRAIN",
+      "width": 2,
+      "couplingPadding1": 0,
+      "couplingPadding2": 0,
+      "wikipediaArticle": "MTR_Rotem_EMU",
+      "tags": [
+        "family:rv_k_train",
+        "iso_3166:HK",
+        "doors:2",
+        "type:trailer"
+      ],
+      "models": [
+        {
+          "modelResource": "mtr:models/vehicle/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_common.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_end_1.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:train/krv/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "modelPropertiesResource": "mtr:train/krv/k_train_display_prop.json",
+          "positionDefinitionsResource": "mtr:train/krv/k_train_display_def_mini.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_end_2.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/door_overlay.bbmodel",
+          "textureResource": "mtr:textures/overlay/door_overlay_k_train_left.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_door_left_overlay.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/door_overlay.bbmodel",
+          "textureResource": "mtr:textures/overlay/door_overlay_k_train_right.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_door_right_overlay.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        }
+      ],
+      "bogie1Models": [
+        {
+          "modelResource": "mtr:models/vehicle/bogie_1.bbmodel",
+          "textureResource": "mtr:textures/vehicle/bogie_1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/bogie_1.json",
+          "positionDefinitionsResource": "mtr:properties/definition/origin.json"
+        }
+      ],
+      "bogie2Models": [
+        {
+          "modelResource": "mtr:models/vehicle/bogie_1.bbmodel",
+          "textureResource": "mtr:textures/vehicle/bogie_1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/bogie_1.json",
+          "positionDefinitionsResource": "mtr:properties/definition/origin.json"
+        }
+      ],
+      "hasGangway1": true,
+      "hasGangway2": true,
+      "legacySpeedSoundBaseResource": "k_train",
+      "legacySpeedSoundCount": 66,
+      "legacyDoorSoundBaseResource": "k_train",
+      "legacyDoorCloseSoundTime": 1,
+      "length": 10,
+      "bogie1Position": -5,
+      "bogie2Position": 5
+    },
+    {
+      "id": "m1_banqiao_train_mini_cab_1",
+      "name": "Railway Vision M1 K-Train Cab (Forwards, Mini)",
+      "color": "ac7aff",
+      "transportMode": "TRAIN",
+      "width": 2,
+      "couplingPadding1": 2,
+      "couplingPadding2": 0,
+      "wikipediaArticle": "MTR_Rotem_EMU",
+      "tags": [
+        "family:rv_k_train",
+        "iso_3166:HK",
+        "doors:2",
+        "type:cab_1"
+      ],
+      "models": [
+        {
+          "modelResource": "mtr:models/vehicle/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_common.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_head_1.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:train/krv/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "modelPropertiesResource": "mtr:train/krv/k_train_display_prop.json",
+          "positionDefinitionsResource": "mtr:train/krv/k_train_display_def_mini.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/k_train.bbmodel",
+          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_end_2.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/door_overlay.bbmodel",
+          "textureResource": "mtr:textures/overlay/door_overlay_k_train_left.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_door_left_overlay.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        },
+        {
+          "modelResource": "mtr:models/vehicle/door_overlay.bbmodel",
+          "textureResource": "mtr:textures/overlay/door_overlay_k_train_right.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/k_train_door_right_overlay.json",
+          "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
+        }
+      ],
+      "bogie1Models": [
+        {
+          "modelResource": "mtr:models/vehicle/bogie_1.bbmodel",
+          "textureResource": "mtr:textures/vehicle/bogie_1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/bogie_1.json",
+          "positionDefinitionsResource": "mtr:properties/definition/origin.json"
+        }
+      ],
+      "bogie2Models": [
+        {
+          "modelResource": "mtr:models/vehicle/bogie_1.bbmodel",
+          "textureResource": "mtr:textures/vehicle/bogie_1.png",
+          "modelPropertiesResource": "mtr:properties/vehicle/bogie_1.json",
+          "positionDefinitionsResource": "mtr:properties/definition/origin.json"
+        }
+      ],
+      "hasGangway1": false,
+      "hasGangway2": true,
+      "legacySpeedSoundBaseResource": "k_train",
+      "legacySpeedSoundCount": 66,
+      "legacyDoorSoundBaseResource": "k_train",
+      "legacyDoorCloseSoundTime": 1,
+      "length": 10,
+      "bogie1Position": -1,
+      "bogie2Position": 5
+    }
+
+    ],
     "signs":
     [],
     "rails":
