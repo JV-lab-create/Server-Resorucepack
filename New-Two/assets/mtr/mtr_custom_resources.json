@@ -19,19 +19,19 @@
       "models": [
         {
           "modelResource": "mtr:models/vehicle/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "textureResource": "mtr:trains/b1111a_cm1.png",
           "modelPropertiesResource": "mtr:properties/vehicle/k_train_common.json",
           "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
         },
         {
           "modelResource": "mtr:models/vehicle/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "textureResource": "mtr:trains/b1111a_cm1.png",
           "modelPropertiesResource": "mtr:properties/vehicle/k_train_end_1.json",
           "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
         },
         {
           "modelResource": "mtr:models/vehicle/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "textureResource": "mtr:trains/b1111a_cm1.png",
           "modelPropertiesResource": "mtr:properties/vehicle/k_train_head_2.json",
           "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
         },
@@ -43,7 +43,7 @@
         },
         {
           "modelResource": "mtr:train/krv/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "textureResource": "mtr:trains/b1111a_cm1.png",
           "modelPropertiesResource": "mtr:train/krv/k_train_display_prop.json",
           "positionDefinitionsResource": "mtr:train/krv/k_train_display_def_mini.json"
         },
@@ -98,25 +98,25 @@
       "models": [
         {
           "modelResource": "mtr:models/vehicle/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "textureResource": "mtr:trains/b1111a_cm1.png",
           "modelPropertiesResource": "mtr:properties/vehicle/k_train_common.json",
           "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
         },
         {
           "modelResource": "mtr:models/vehicle/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "textureResource": "mtr:trains/b1111a_cm1.png",
           "modelPropertiesResource": "mtr:properties/vehicle/k_train_end_1.json",
           "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
         },
         {
           "modelResource": "mtr:train/krv/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "textureResource": "mtr:trains/b1111a_cm1.png",
           "modelPropertiesResource": "mtr:train/krv/k_train_display_prop.json",
           "positionDefinitionsResource": "mtr:train/krv/k_train_display_def_mini.json"
         },
         {
           "modelResource": "mtr:models/vehicle/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "textureResource": "mtr:trains/b1111a_cm1.png",
           "modelPropertiesResource": "mtr:properties/vehicle/k_train_end_2.json",
           "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
         },
@@ -177,25 +177,25 @@
       "models": [
         {
           "modelResource": "mtr:models/vehicle/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "textureResource": "mtr:trains/b1111a_cm1.png",
           "modelPropertiesResource": "mtr:properties/vehicle/k_train_common.json",
           "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
         },
         {
           "modelResource": "mtr:models/vehicle/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "textureResource": "mtr:trains/b1111a_cm1.png",
           "modelPropertiesResource": "mtr:properties/vehicle/k_train_head_1.json",
           "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
         },
         {
           "modelResource": "mtr:train/krv/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "textureResource": "mtr:trains/b1111a_cm1.png",
           "modelPropertiesResource": "mtr:train/krv/k_train_display_prop.json",
           "positionDefinitionsResource": "mtr:train/krv/k_train_display_def_mini.json"
         },
         {
           "modelResource": "mtr:models/vehicle/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/b1111a_cm1.png",
+          "textureResource": "mtr:trains/b1111a_cm1.png",
           "modelPropertiesResource": "mtr:properties/vehicle/k_train_end_2.json",
           "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
         },
@@ -259,19 +259,19 @@
       "models": [
         {
           "modelResource": "mtr:models/vehicle/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "textureResource": "mtr:trains/m1_banqiao.png",
           "modelPropertiesResource": "mtr:properties/vehicle/k_train_common.json",
           "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
         },
         {
           "modelResource": "mtr:models/vehicle/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "textureResource": "mtr:trains/m1_banqiao.png",
           "modelPropertiesResource": "mtr:properties/vehicle/k_train_end_1.json",
           "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
         },
         {
           "modelResource": "mtr:models/vehicle/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "textureResource": "mtr:trains/m1_banqiao.png",
           "modelPropertiesResource": "mtr:properties/vehicle/k_train_head_2.json",
           "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
         },
@@ -283,7 +283,7 @@
         },
         {
           "modelResource": "mtr:train/krv/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "textureResource": "mtr:trains/m1_banqiao.png",
           "modelPropertiesResource": "mtr:train/krv/k_train_display_prop.json",
           "positionDefinitionsResource": "mtr:train/krv/k_train_display_def_mini.json"
         },
@@ -338,25 +338,25 @@
       "models": [
         {
           "modelResource": "mtr:models/vehicle/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "textureResource": "mtr:trains/m1_banqiao.png",
           "modelPropertiesResource": "mtr:properties/vehicle/k_train_common.json",
           "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
         },
         {
           "modelResource": "mtr:models/vehicle/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "textureResource": "mtr:trains/m1_banqiao.png",
           "modelPropertiesResource": "mtr:properties/vehicle/k_train_end_1.json",
           "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
         },
         {
           "modelResource": "mtr:train/krv/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "textureResource": "mtr:trains/m1_banqiao.png",
           "modelPropertiesResource": "mtr:train/krv/k_train_display_prop.json",
           "positionDefinitionsResource": "mtr:train/krv/k_train_display_def_mini.json"
         },
         {
           "modelResource": "mtr:models/vehicle/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "textureResource": "mtr:trains/m1_banqiao.png",
           "modelPropertiesResource": "mtr:properties/vehicle/k_train_end_2.json",
           "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
         },
@@ -417,25 +417,25 @@
       "models": [
         {
           "modelResource": "mtr:models/vehicle/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "textureResource": "mtr:trains/m1_banqiao.png",
           "modelPropertiesResource": "mtr:properties/vehicle/k_train_common.json",
           "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
         },
         {
           "modelResource": "mtr:models/vehicle/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "textureResource": "mtr:trains/m1_banqiao.png",
           "modelPropertiesResource": "mtr:properties/vehicle/k_train_head_1.json",
           "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
         },
         {
           "modelResource": "mtr:train/krv/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "textureResource": "mtr:trains/m1_banqiao.png",
           "modelPropertiesResource": "mtr:train/krv/k_train_display_prop.json",
           "positionDefinitionsResource": "mtr:train/krv/k_train_display_def_mini.json"
         },
         {
           "modelResource": "mtr:models/vehicle/k_train.bbmodel",
-          "textureResource": "mtr:train/krv/m1_banqiao.png",
+          "textureResource": "mtr:trains/m1_banqiao.png",
           "modelPropertiesResource": "mtr:properties/vehicle/k_train_end_2.json",
           "positionDefinitionsResource": "mtr:properties/definition/urban_line_mini_base.json"
         },
